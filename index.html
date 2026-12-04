@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Journey in Software Testing | Jherwin C. Magpantay</title>
+<meta name="description" content="Jherwin C. Magpantay's software testing portfolio: five test cycles and 14 test cases on KULTOURA for IT 414 System Quality Assurance.">
+<meta property="og:title" content="My Journey in Software Testing | Jherwin C. Magpantay">
+<meta property="og:description" content="How I went from thinking testing was just clicking around to testing a real system across five test cycles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' fill='%23fff' text-anchor='middle'%3EJM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark">JM</span>Portfolio</a>
+    <ul>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#challenges">Challenges</a></li>
+      <li><a href="#lessons">Lessons</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+    </ul>
+    <a class="btn dl" href="assets/Magpantay-SQA-Portfolio.pdf" download>Portfolio PDF <svg width="14" height="14" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 1.5 V8 M2 5.2 L5 8 L8 5.2"/></svg></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</nav>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">My Journey in Software Testing</div>
+      <h1>
+        <span class="ln"><span>Hello, I'm <b>Jherwin C. Magpantay.</b></span></span>
+        <span class="ln"><span>Student <span class="outline type" data-type="Tester">Tester</span><span class="caret" aria-hidden="true"></span></span></span>
+        <span class="ln"><span>From <b>BSIT-BA-4102.</b></span></span>
+      </h1>
+      <p class="intro rv">Before IT 414, I thought testing was just clicking around a system to see if an error shows up.
+        This portfolio shows how that changed after I tested a real system across five test cycles.</p>
+      <div class="actions rv">
+        <a class="btn" href="#journey">Start the journey <svg width="14" height="14" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 1.5 V8 M2 5.2 L5 8 L8 5.2"/></svg></a>
+        <a class="btn ghost" href="assets/Magpantay-SQA-Portfolio.pdf" download>Download PDF</a>
+      </div>
+      <div class="socials rv">
+        <a href="https://github.com/magpantayjherwin-web" target="_blank" rel="noopener" aria-label="GitHub profile"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+        <a href="assets/Magpantay-SQA-Portfolio.pdf" aria-label="Portfolio PDF"><svg viewBox="0 0 28 28" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 H17 L21 8 V24 H8 Z"/><path d="M17 4 V8 H21 M11 13 H18 M11 17 H18 M11 21 H15"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-art"><svg viewBox="0 0 320 360" class="ill ill-cover " role="img" aria-label="Illustration of a student tester with a laptop and magnifying glass" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M6 338 H314" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 300 C50 262 110 250 160 262 C210 250 276 260 272 302 C270 332 222 340 162 336 C102 340 54 330 52 300 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 304 C132 284 192 282 232 306" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 318 C104 322 126 322 142 316" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 312 C52 318 58 332 74 330 C88 330 92 320 84 314 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 314 C276 318 276 334 258 334 C246 334 240 326 248 318 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 272 C96 222 112 168 160 160 C212 168 226 222 214 272 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 196 C138 224 134 246 126 266" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M150 178 C164 206 158 238 168 266" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M190 186 C200 214 204 238 196 262" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M140 172 C150 184 170 184 182 172" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  
+  <path d="M154.0 142.0 L154.0 160.0 L174.0 160.0 L174.0 142.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132.0 116.0 C130.0 82.0 156.0 70.0 174.0 74.0 C194.0 78.0 196.0 106.0 190.0 126.0
+           C188.0 144.0 174.0 154.0 160.0 152.0 C142.0 150.0 132.0 136.0 132.0 116.0 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130.0 122.0 C120.0 86.0 146.0 62.0 172.0 66.0 C196.0 68.0 206.0 86.0 196.0 100.0
+           C182.0 92.0 166.0 94.0 158.0 104.0 C154.0 112.0 150.0 118.0 146.0 116.0
+           C142.0 110.0 136.0 112.0 136.0 120.0 C136.0 128.0 130.0 130.0 130.0 122.0 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140.0 120.0 C134.0 118.0 132.0 128.0 140.0 132.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="eye" cx="176.0" cy="114.0" r="2.6" fill="#000"/>
+  <path d="M168.0 99.0 L182.0 97.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M167.0 113.0 L142.0 117.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="lens"><circle cx="176.0" cy="113.0" r="8.6" fill="none" stroke="#000" stroke-width="2.8"/></g>
+  <path d="M184.6 112.0 L191.0 111.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M188.0 116.0 L194.0 128.0 L187.0 129.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.0 140.0 C178.0 142.0 182.0 141.0 185.0 138.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M170 212 L250 194 L264 256 L184 272 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-dot" cx="218" cy="234" r="6" fill="#fff"/>
+  <path d="M132 276 L266 256" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <path d="M122 200 C108 238 124 266 168 266" stroke="#fff" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M122 200 C108 238 124 266 168 266" stroke="#000" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="172" cy="265" r="8" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="mag-arm"><path d="M204 184 C236 168 246 140 248 116" stroke="#fff" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M204 184 C236 168 246 140 248 116" stroke="#000" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="249" cy="110" r="8" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M252 102 L260 90" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="274" cy="70" r="24" fill="#fff" stroke="#000" stroke-width="4"/>
+  <path d="M262 62 C266 54 274 52 280 54" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path class="spark s1" d="M18 92 l6 -6 m-6 0 l6 6" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="spark s2" d="M296 150 l8 0 m-4 -4 l0 8" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="spark s3" cx="44" cy="170" r="3" fill="#000"/>
+</svg></div>
+  </div>
+  <div class="wrap">
+    <div class="stats stagger">
+      <div class="stat"><div class="n" data-count="14">14</div><div class="t">Test cases executed</div></div>
+      <div class="stat"><div class="n" data-count="5">5</div><div class="t">Test cycles</div></div>
+      <div class="stat"><div class="n" data-count="6">6</div><div class="t">Modules tested</div></div>
+      <div class="stat"><div class="n" data-count="1">1</div><div class="t">Test case log written</div></div>
+    </div>
+  </div>
+  <div class="course-strip" aria-hidden="true"><div class="track"><span>IT 414</span><span>System Quality Assurance</span><span>Final Project</span><span>KULTOURA</span><span>5 Test Cycles</span><span>14 Test Cases</span><span>BSIT-BA-4102</span><span>IT 414</span><span>System Quality Assurance</span><span>Final Project</span><span>KULTOURA</span><span>5 Test Cycles</span><span>14 Test Cases</span><span>BSIT-BA-4102</span></div></div>
+  <div class="wrap" style="margin-top:22px;display:flex;gap:28px;flex-wrap:wrap;font-size:15px;color:#5c5c5c">
+    <span><b style="color:#0a0a0a">Course</b> · IT 414: System Quality Assurance, Ma'am Angeline B. Jaurigue, MIT</span>
+    <span><b style="color:#0a0a0a">Project</b> · Testing Group BALETEGO, December 2026</span>
+  </div>
+</section>
+
+<!-- 01 JOURNEY -->
+<section class="sec" id="journey">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="sec-num">01</span><h2>My Learning <b>Journey</b></h2><p>Where I started, where I am now, and what caught my interest.</p></header>
+    <div class="about">
+      <div class="frame rv l"><svg viewBox="0 0 290 300" class="ill ill-think" role="img" aria-label="Illustration of a student thinking, with a checklist in a thought bubble" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M30 298 C30 214 62 176 112 172 C162 176 190 214 190 298 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 222 C76 246 74 268 68 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M108 196 C120 226 112 258 120 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M150 214 C160 240 160 266 154 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M92 184 C102 196 124 196 134 184" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  
+  <path d="M106.0 154.0 L106.0 172.0 L126.0 172.0 L126.0 154.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84.0 128.0 C82.0 94.0 108.0 82.0 126.0 86.0 C146.0 90.0 148.0 118.0 142.0 138.0
+           C140.0 156.0 126.0 166.0 112.0 164.0 C94.0 162.0 84.0 148.0 84.0 128.0 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82.0 134.0 C72.0 98.0 98.0 74.0 124.0 78.0 C148.0 80.0 158.0 98.0 148.0 112.0
+           C134.0 104.0 118.0 106.0 110.0 116.0 C106.0 124.0 102.0 130.0 98.0 128.0
+           C94.0 122.0 88.0 124.0 88.0 132.0 C88.0 140.0 82.0 142.0 82.0 134.0 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92.0 132.0 C86.0 130.0 84.0 140.0 92.0 144.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="eye" cx="128.0" cy="126.0" r="2.6" fill="#000"/>
+  <path d="M120.0 111.0 L134.0 109.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M119.0 125.0 L94.0 129.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="lens"><circle cx="128.0" cy="125.0" r="8.6" fill="none" stroke="#000" stroke-width="2.8"/></g>
+  <path d="M136.6 124.0 L143.0 123.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M140.0 128.0 L146.0 140.0 L139.0 141.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.0 152.0 C130.0 154.0 134.0 153.0 137.0 150.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  
+  <path d="M96 262 C98 222 112 196 128 180" stroke="#fff" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M96 262 C98 222 112 196 128 180" stroke="#000" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="130" cy="176" r="9" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="dot d1" cx="196" cy="128" r="4" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="dot d2" cx="210" cy="108" r="6" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="bubble"><rect x="196" y="22" width="86" height="72" rx="14" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M210 42 l5 5 l9 -10 M232 43 H268" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M210 60 l5 5 l9 -10 M232 61 H262" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M210 76 l12 0 M232 78 H256" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+</svg></div>
+      <div>
+        <div class="blk rv"><span class="label">Before the course</span>
+          <p>I thought software testing meant clicking everything on a system and checking if an error pops up.
+             I didn't know there was a process behind it.</p></div>
+        <div class="blk rv"><span class="label">What I understand now</span>
+          <p>Testing is planned work. Each test case has an objective, a condition, steps, expected results, and a
+             requirement ID that it traces back to. I also learned to test what a system should <i>not</i> allow, like
+             signing up without accepting the Terms, or opening the admin dashboard as a regular user.</p>
+          <p>Our IM says testing is about measuring a program's quality against expectations and standards. That matched
+             what I did on KULTOURA, where I spent more time checking expected results than hunting for random errors.</p></div>
+        <div class="then-now rv">
+          <div class="card"><span class="label">Then</span>Click everything and wait for an error.</div>
+          <div class="arrow"><svg width="26" height="26" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 5 H8 M5.2 2 L8 5 L5.2 8"/></svg></div>
+          <div class="card inv"><span class="label">Now</span>Plan, trace, execute, document, re-test.</div>
+        </div>
+      </div>
+    </div>
+    <h3 class="topics-title rv">Most interesting <b>topics</b></h3>
+    <div class="topics" style="margin-top:22px">
+      <article class="card inv lift rv"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="9"/><path d="M10 10 L18 18 M18 10 L10 18"/></svg></div>
+        <h3>Valid vs. Invalid Test Cases</h3>
+        <p>Our IM lists this as a basic testing principle: test cases should cover invalid and unexpected inputs, not only
+           valid ones. 8 of my 14 test cases were invalid cases, so I saw this principle in practice.</p></article>
+      <article class="card lift rv"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="14" cy="16" rx="6" ry="7"/><path d="M14 9 V23 M8 14 H4 M20 14 H24 M8 19 L5 22 M20 19 L23 22 M10 9 L8 5 M18 9 L20 5"/></svg></div>
+        <h3>Defect Reporting and the Bug Life Cycle</h3>
+        <p>In KULTOURA, I watched bugs move from <i>found</i> to <i>fixed</i> to <i>re-tested</i> across our cycles.
+           I took part in that cycle myself when I re-tested TC-046.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 02 ACTIVITIES -->
+<section class="sec" id="activities" style="padding-bottom:70px">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="sec-num">02</span><h2>My Activity <b>Experiences</b></h2><p>What our group did, and what I did myself.</p></header>
+    <div class="gm">
+      <article class="card rv l"><span class="label">Our group's activity</span>
+        <p>Our group, BALETEGO, was the testing team for <b>KULTOURA</b>, a cultural and tourism management system for
+           the Municipality of Malvar, Batangas, built by another group. Across five test cycles, we ran 51 system test
+           cases on seven modules using the <b>E8: Test Case</b> and <b>E9: Test Case Log</b> templates from Appendix E
+           of our IM. Airon Clever Gonzal wrote the test cases, and all four of us (Carandang, Garcia, Gonzal, and I)
+           executed them.</p>
+        <div class="facts"><span>51 test cases</span><span>7 modules</span><span>5 cycles</span><span>4 testers</span></div></article>
+      <article class="card inv rv r"><span class="label">My part</span>
+        <p>I executed <b>14 test cases</b>, at least one in every cycle. I wrote the <b>Test Case Log for Cycle 4</b> and
+           did the <b>Cycle 5 re-test of TC-046</b>.</p>
+        <div class="facts"><span>14 executions</span><span>6 valid · 8 invalid</span><span>1 log</span><span>1 re-test</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <header class="sec-head rv"><h2>My Test <b>Cycles</b></h2>
+      <p>Only my own test cases are listed. Filled squares mark my extra tasks.</p></header>
+    <div class="timeline">
+      <div class="rail"><i></i></div>
+      <div class="cyc"><div class="node">1</div><div class="dcard"><div class="top"><h3>Cycle 1</h3><span class="dt">Oct 3, 2026</span></div><ul><li class=""><b>TC-005</b>Sign up without accepting Terms</li><li class=""><b>TC-006</b>Login with correct details</li><li class=""><b>TC-011</b>Password reset with wrong verification</li><li class=""><b>TC-015</b>Category with no records</li></ul></div></div>
+      <div class="cyc"><div class="node">2</div><div class="dcard"><div class="top"><h3>Cycle 2</h3><span class="dt">Oct 10, 2026</span></div><ul><li class=""><b>TC-019</b>Filter with no matches</li><li class=""><b>TC-025</b>Near You with location blocked</li><li class=""><b>TC-028</b>Favorites of another user</li><li class=""><b>TC-032</b>Delete a diary entry</li><li class=""><b>TC-034</b>Unpublished listing in Most Popular</li><li class=""><b>TC-038</b>Admin adds content in all 6 sections</li></ul></div></div>
+      <div class="cyc"><div class="node">3</div><div class="dcard"><div class="top"><h3>Cycle 3</h3><span class="dt">Oct 17, 2026</span></div><ul><li class=""><b>TC-041</b>Admin deletes content in all sections</li></ul></div></div>
+      <div class="cyc"><div class="node">4</div><div class="dcard"><div class="top"><h3>Cycle 4</h3><span class="dt">Oct 31, 2026</span></div><ul><li class=""><b>TC-044</b>Analytics page views match 11 recorded views</li><li class=""><b>TC-048</b>Regular user can't open the dashboard</li><li class="me"><b>LOG</b>Wrote the Cycle 4 Test Case Log</li></ul></div></div>
+      <div class="cyc"><div class="node">5</div><div class="dcard"><div class="top"><h3>Cycle 5</h3><span class="dt">Nov 21, 2026</span></div><ul><li class="me"><b>TC-046</b>Re-test: momentum indicator fixed</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="sec-num">02</span><h2>My <b>Test Cases</b></h2>
+      <p>My favorite, what helped most, and the evidence.</p></header>
+    <div class="tiles stagger">
+      <div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="9"/><path d="M10 10 L18 18 M18 10 L10 18"/></svg><div class="id">TC-005</div><div class="w">Sign up</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="13" width="14" height="11" rx="2"/><path d="M10 13 V10 A4 4 0 0 1 18 10 V13 M14 17 V20"/></svg><div class="id">TC-006</div><div class="w">Login</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="13" width="14" height="11" rx="2"/><path d="M10 13 V10 A4 4 0 0 1 18 10 V13 M14 17 V20"/></svg><div class="id">TC-011</div><div class="w">Reset</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 H17 L21 8 V24 H8 Z"/><path d="M17 4 V8 H21 M11 13 H18 M11 17 H18 M11 21 H15"/></svg><div class="id">TC-015</div><div class="w">Listings</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="9"/><path d="M10 10 L18 18 M18 10 L10 18"/></svg><div class="id">TC-019</div><div class="w">Filter</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14 C7 7 21 7 25 14 C21 21 7 21 3 14 Z"/><circle cx="14" cy="14" r="3.5"/></svg><div class="id">TC-025</div><div class="w">Near You</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="13" width="14" height="11" rx="2"/><path d="M10 13 V10 A4 4 0 0 1 18 10 V13 M14 17 V20"/></svg><div class="id">TC-028</div><div class="w">Favorites</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 H17 L21 8 V24 H8 Z"/><path d="M17 4 V8 H21 M11 13 H18 M11 17 H18 M11 21 H15"/></svg><div class="id">TC-032</div><div class="w">Diary</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14 C7 7 21 7 25 14 C21 21 7 21 3 14 Z"/><circle cx="14" cy="14" r="3.5"/></svg><div class="id">TC-034</div><div class="w">Popular</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="18" height="18" rx="2"/><path d="M9 14 L13 18 L20 9"/></svg><div class="id">TC-038</div><div class="w">Admin add</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="18" height="18" rx="2"/><path d="M9 14 L13 18 L20 9"/></svg><div class="id">TC-041</div><div class="w">Admin delete</div></div><div class="tile inv"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="9"/><path d="M14 9 V14 L18 16"/></svg><div class="id">TC-044</div><div class="w">Analytics</div></div><div class="tile"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="13" width="14" height="11" rx="2"/><path d="M10 13 V10 A4 4 0 0 1 18 10 V13 M14 17 V20"/></svg><div class="id">TC-048</div><div class="w">Access</div></div><div class="tile inv"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12 A8 8 0 0 1 20 8 L22 6 M22 6 V11 H17"/><path d="M22 16 A8 8 0 0 1 8 20 L6 22 M6 22 V17 H11"/></svg><div class="id">TC-046</div><div class="w">Re-test</div></div>
+    </div>
+    <p class="tile-note">Black tiles: test cases with screenshot or document evidence below.</p>
+    <div class="two">
+      <article class="card rv l"><span class="label">The activity I enjoyed most</span>
+        <p>I enjoyed testing KULTOURA across all five cycles because each one taught me something different.</p>
+        <ul class="cyc-list">
+          <li><span>C1</span>In TC-005, I left the Terms and Privacy box unchecked on purpose to see if the system would block
+              the sign-up. This was the first time I realized testing is more than clicking.</li>
+          <li><span>C2</span>In TC-028, I checked if one user could see another user's Favorites. It taught me why each
+              user's data needs to stay private.</li>
+          <li><span>C3</span>In TC-041, I deleted test entries in every admin section and checked that they disappeared
+              from the public pages too.</li>
+          <li><span>C4</span>In TC-044, I viewed one listing 11 times and checked if the analytics dashboard counted it right.
+              In TC-048, I tried to open the admin dashboard as a regular user. I also wrote the Cycle 4 Test Case Log.</li>
+          <li><span>C5</span>In the TC-046 re-test, I confirmed that the momentum bug found in Cycle 4 was fixed.</li>
+        </ul>
+        <p style="margin-top:14px">What I liked most was seeing the system improve from Cycle 1 to Cycle 5.</p></article>
+      <article class="card inv rv r"><span class="label">What helped me understand testing best</span>
+        <p>Testing valid and invalid cases, together with the TC-046 re-test.</p>
+        <p>Since 8 of my 14 cases were invalid, I learned to check how the system behaves when a user does something
+           wrong, not only whether it works.</p>
+        <p>In TC-046, my groupmate Airon found that the momentum indicator didn't show the previous week's count in
+           Cycle 4. The developers fixed it, and I re-tested it in Cycle 5. That showed me that testing doesn't end when
+           you find a bug.</p></article>
+    </div>
+    <div class="evidence">
+      <div class="ev-title rv"><h3>Evidence from my test cases</h3>
+        <p>Actual screenshots and pages from our KULTOURA test documentation. Click to enlarge.</p></div>
+      <div class="ev-grid stagger">
+        <figure class="shot">
+          <button aria-label="Enlarge TC-044 listing screenshot"><img src="assets/img/tc044_listing.jpg" alt="TC-044: viewing the Tito Edwin and Tita Mhina's Restaurant listing" loading="lazy"></button>
+          <button aria-label="Enlarge TC-044 dashboard screenshot"><img src="assets/img/tc044_mostviewed.jpg" alt="TC-044: Most Viewed Content on the analytics dashboard showing 11 views" loading="lazy"></button>
+          <figcaption class="cap"><b>TC-044 · Cycle 4.</b> Viewing the listing, then the dashboard's Most Viewed Content
+            showing Tito Edwin &amp; Tita Mhina's Restaurant at 11 views. (Doc p. 93)</figcaption></figure>
+        <figure class="shot">
+          <button aria-label="Enlarge TC-048 address bar screenshot"><img src="assets/img/tc048_typed.jpg" alt="TC-048: the admin dashboard address typed in by a logged-in regular user" loading="lazy"></button>
+          <button aria-label="Enlarge TC-048 login screenshot"><img src="assets/img/tc048_login.jpg" alt="TC-048: the login page shown after logging out" loading="lazy"></button>
+          <figcaption class="cap"><b>TC-048 · Cycle 4.</b> The admin dashboard address typed in by a logged-in regular user,
+            and the login page shown after logging out. (Doc pp. 99–100)</figcaption></figure>
+        <figure class="shot">
+          <button class="crop" aria-label="Enlarge TC-046 test case page"><img src="assets/img/tc046_page.jpg" alt="TC-046 v2.0 Cycle 5 re-test page with Magpantay as tester" loading="lazy"></button>
+          <button aria-label="Enlarge Cycle 4 Test Case Log"><img src="assets/img/log_cycle4.jpg" alt="Cycle 4 Test Case Log with Magpantay, Jherwin C. as author" loading="lazy"></button>
+          <figcaption class="cap"><b>TC-046 v2.0 · Cycle 5</b> re-test page with my name as tester, and the <b>Cycle 4 Test
+            Case Log</b> with my name as author. (Doc pp. 116, 105)</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 CHALLENGES -->
+<section class="sec" id="challenges" style="padding-top:40px">
+  <div class="wrap">
+    <div class="ch-art rv z"><svg viewBox="0 0 290 300" class="ill ill-magnify" role="img" aria-label="Illustration of a student holding a magnifying glass" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M30 298 C30 214 62 176 112 172 C162 176 190 214 190 298 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 222 C76 246 74 268 68 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M108 196 C120 226 112 258 120 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M150 214 C160 240 160 266 154 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M92 184 C102 196 124 196 134 184" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  
+  <path d="M106.0 154.0 L106.0 172.0 L126.0 172.0 L126.0 154.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84.0 128.0 C82.0 94.0 108.0 82.0 126.0 86.0 C146.0 90.0 148.0 118.0 142.0 138.0
+           C140.0 156.0 126.0 166.0 112.0 164.0 C94.0 162.0 84.0 148.0 84.0 128.0 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82.0 134.0 C72.0 98.0 98.0 74.0 124.0 78.0 C148.0 80.0 158.0 98.0 148.0 112.0
+           C134.0 104.0 118.0 106.0 110.0 116.0 C106.0 124.0 102.0 130.0 98.0 128.0
+           C94.0 122.0 88.0 124.0 88.0 132.0 C88.0 140.0 82.0 142.0 82.0 134.0 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92.0 132.0 C86.0 130.0 84.0 140.0 92.0 144.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="eye" cx="128.0" cy="126.0" r="2.6" fill="#000"/>
+  <path d="M120.0 111.0 L134.0 109.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M119.0 125.0 L94.0 129.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="lens"><circle cx="128.0" cy="125.0" r="8.6" fill="none" stroke="#000" stroke-width="2.8"/></g>
+  <path d="M136.6 124.0 L143.0 123.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M140.0 128.0 L146.0 140.0 L139.0 141.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.0 152.0 C130.0 154.0 134.0 153.0 137.0 150.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  
+  <g class="mag-arm2"><path d="M84 250 C100 220 140 204 168 196" stroke="#fff" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M84 250 C100 220 140 204 168 196" stroke="#000" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="172" cy="194" r="9" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M178 186 L190 170" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="212" cy="142" r="32" fill="#fff" stroke="#000" stroke-width="4"/>
+  <path d="M196 132 C200 122 210 118 218 120" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="212" y="152" font-family="Poppins" font-weight="700" font-size="26" text-anchor="middle" fill="#000">!</text></g>
+
+</svg></div>
+    <header class="sec-head rv"><span class="sec-num">03</span><h2>My <b>Challenges</b></h2><p>The hardest parts for me, and how I got through them.</p></header>
+    <div class="ch-list">
+      <article class="ch rv"><div class="no">01</div><div><h3>Matching test cases to requirement IDs</h3><p>Each test case had to trace back to a functional requirement (FR). Some modules, like Favorites, Travel Diary, and System Management, had no FR at all, so we had to mark them "None."</p></div><div class="how"><span class="label">How I handled it</span><p>I went back to KULTOURA's Table 1 of functional requirements and the test objective IDs from the developers. I re-read the Requirements Traceability Matrix template (E3) in our IM and asked my groupmates, especially Airon, who wrote the test cases.</p></div></article>
+      <article class="ch rv"><div class="no">02</div><div><h3>Writing the Cycle 4 Test Case Log</h3><p>The log had to match the test case pages exactly: dates, actual results, and requirement IDs. It was easy to make small mistakes.</p></div><div class="how"><span class="label">How I handled it</span><p>I followed the format of the earlier cycle logs and the E9 template. I compared each log entry with its test case page one by one and asked my groupmates to check it before we submitted.</p></div></article>
+      <article class="ch rv"><div class="no">03</div><div><h3>Switching between modules every cycle</h3><p>I tested AUTH, LIST, PERS, ADM-CM, and AN, so each cycle I had to understand a different part of the system.</p></div><div class="how"><span class="label">How I handled it</span><p>I used the system as a normal user first, read the steps and expected results carefully before running each test, and asked groupmates who had already tested that module.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" style="padding:90px 0">
+  <div class="wrap">
+    <header class="sec-head rv" style="text-align:left;margin-bottom:34px"><h2>What I <b>learned</b> from it</h2></header>
+    <div class="lgrid stagger">
+      <div class="dcard"><b>Traceability makes testing clearer.</b>When you know which requirement you're testing, you know what should happen.</div>
+      <div class="dcard"><b>Documentation matters as much as the test.</b>A passing test means little if the record is wrong.</div>
+      <div class="dcard"><b>It's okay to ask.</b>We finished faster because we helped each other.</div>
+      <div class="dcard"><b>Understand the system first.</b>You have to understand a system before you test it, instead of just following steps.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LESSONS -->
+<section class="sec" id="lessons">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="sec-num">04</span><h2>My Lessons <b>Learned</b></h2><p>Eight lessons, why each one matters, and how I'll use it after this course.</p></header>
+    <div class="lessons stagger">
+      <article class="les"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5 L7 21 L11 17 L14 23 L17 22 L14 16 L20 16 Z"/></svg></div><div><h3>1. Testing is more than clicking around.</h3><div class="row"><em>Why</em>Testing measures quality against what the system is supposed to do.</div><div class="row"><em>Future</em>I'll write a simple test plan before testing my own projects.</div></div></article><article class="les inv"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="9"/><path d="M10 10 L18 18 M18 10 L10 18"/></svg></div><div><h3>2. Test invalid inputs, not just valid ones.</h3><div class="row"><em>Why</em>Many problems show up when users make mistakes, and 8 of my 14 cases were invalid.</div><div class="row"><em>Future</em>I'll add negative tests for every feature in my capstone or at work.</div></div></article><article class="les"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16 L16 12"/><path d="M10 13 L7 16 A3.5 3.5 0 0 0 12 21 L15 18"/><path d="M18 15 L21 12 A3.5 3.5 0 0 0 16 7 L13 10"/></svg></div><div><h3>3. Traceability keeps testing focused.</h3><div class="row"><em>Why</em>A test linked to a requirement tells you why you're running it.</div><div class="row"><em>Future</em>I'll tag each test I write with a requirement ID.</div></div></article><article class="les"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 H17 L21 8 V24 H8 Z"/><path d="M17 4 V8 H21 M11 13 H18 M11 17 H18 M11 21 H15"/></svg></div><div><h3>4. Documentation is as important as testing.</h3><div class="row"><em>Why</em>A wrong record makes the result unreliable.</div><div class="row"><em>Future</em>I'll double-check logs and reports before submitting.</div></div></article><article class="les"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12 A8 8 0 0 1 20 8 L22 6 M22 6 V11 H17"/><path d="M22 16 A8 8 0 0 1 8 20 L6 22 M6 22 V17 H11"/></svg></div><div><h3>5. Finding a bug isn't the end. Re-testing is.</h3><div class="row"><em>Why</em>A fix only counts once it is tested again, like TC-046.</div><div class="row"><em>Future</em>I'll re-test every fix before calling it done.</div></div></article><article class="les"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="13" width="14" height="11" rx="2"/><path d="M10 13 V10 A4 4 0 0 1 18 10 V13 M14 17 V20"/></svg></div><div><h3>6. Security and access control need testing.</h3><div class="row"><em>Why</em>Admin pages and each user's data must stay protected (TC-048, TC-028).</div><div class="row"><em>Future</em>I'll test what each user role can and can't open in systems I build.</div></div></article><article class="les"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14 C7 7 21 7 25 14 C21 21 7 21 3 14 Z"/><circle cx="14" cy="14" r="3.5"/></svg></div><div><h3>7. Understand the system before testing it.</h3><div class="row"><em>Why</em>Following steps without understanding them leads to missed problems.</div><div class="row"><em>Future</em>I'll use a system as a normal user before testing it.</div></div></article><article class="les"><div class="ic"><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="3.5"/><circle cx="19" cy="10" r="3.5"/><path d="M4 23 C4 17 16 17 16 23 M13 18 C15 16 24 16 24 23"/></svg></div><div><h3>8. Asking questions and teamwork make testing faster.</h3><div class="row"><em>Why</em>Our group worked faster and made fewer mistakes when we helped each other.</div><div class="row"><em>Future</em>I won't hesitate to ask my team when I'm unsure.</div></div></article>
+    </div>
+    <p class="les-note rv">Lesson 2 is highlighted because it connects to my favorite topic, valid vs. invalid test cases.</p>
+  </div>
+</section>
+
+<!-- 05 SELF-ASSESSMENT -->
+<section class="sec" id="assessment" style="padding-top:20px">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="sec-num">05</span><h2>My <b>Self-Assessment</b></h2><p>An honest look at how I did in IT 414.</p></header>
+    <div class="scores stagger">
+      <div class="score"><div class="big"><span data-count="9">9</span><small>/10</small></div><div class="lbl">Participation</div></div>
+      <div class="score inv"><div class="big" data-count="1.00">1.00</div><div class="lbl">Grade I'd give myself</div></div>
+      <div class="sa-art"><svg viewBox="0 0 290 300" class="ill ill-clipboard" role="img" aria-label="Illustration of a student holding a checked clipboard" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M30 298 C30 214 62 176 112 172 C162 176 190 214 190 298 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 222 C76 246 74 268 68 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M108 196 C120 226 112 258 120 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M150 214 C160 240 160 266 154 292" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M92 184 C102 196 124 196 134 184" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  
+  <path d="M106.0 154.0 L106.0 172.0 L126.0 172.0 L126.0 154.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84.0 128.0 C82.0 94.0 108.0 82.0 126.0 86.0 C146.0 90.0 148.0 118.0 142.0 138.0
+           C140.0 156.0 126.0 166.0 112.0 164.0 C94.0 162.0 84.0 148.0 84.0 128.0 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82.0 134.0 C72.0 98.0 98.0 74.0 124.0 78.0 C148.0 80.0 158.0 98.0 148.0 112.0
+           C134.0 104.0 118.0 106.0 110.0 116.0 C106.0 124.0 102.0 130.0 98.0 128.0
+           C94.0 122.0 88.0 124.0 88.0 132.0 C88.0 140.0 82.0 142.0 82.0 134.0 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92.0 132.0 C86.0 130.0 84.0 140.0 92.0 144.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="eye" cx="128.0" cy="126.0" r="2.6" fill="#000"/>
+  <path d="M120.0 111.0 L134.0 109.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M119.0 125.0 L94.0 129.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="lens"><circle cx="128.0" cy="125.0" r="8.6" fill="none" stroke="#000" stroke-width="2.8"/></g>
+  <path d="M136.6 124.0 L143.0 123.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M140.0 128.0 L146.0 140.0 L139.0 141.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.0 152.0 C130.0 154.0 134.0 153.0 137.0 150.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  
+  <rect x="138" y="168" width="74" height="96" rx="6" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="160" y="160" width="30" height="14" rx="4" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="tick" d="M150 192 l5 5 l9 -10 M172 193 H200" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="tick" d="M150 214 l5 5 l9 -10 M172 215 H196" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="tick" d="M150 236 l5 5 l9 -10 M172 237 H200" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 250 C98 226 122 214 140 218" stroke="#fff" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M86 250 C98 226 122 214 140 218" stroke="#000" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="142" cy="218" r="9" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg></div>
+    </div>
+    <div class="sa-text rv"><span class="label">How I rate my participation</span>
+      <p>I was active in all five test cycles and had test cases in each one. Besides testing, I helped with documentation,
+         like the Cycle 4 Test Case Log. I didn't give myself a perfect score because there were times I relied on my
+         groupmates, especially for writing test cases and understanding requirements. Some cycles also had fewer test
+         cases from me, like one each in Cycles 3 and 5.</p></div>
+    <div class="lists">
+      <div class="card rv l"><span class="label">Skills I improved</span><ul><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 L5.6 10.4 L11.5 3.8"/></svg></span><span>Executing and understanding valid and invalid test cases</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 L5.6 10.4 L11.5 3.8"/></svg></span><span>Documentation (test case logs, actual results)</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 L5.6 10.4 L11.5 3.8"/></svg></span><span>Requirements traceability</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 L5.6 10.4 L11.5 3.8"/></svg></span><span>Attention to detail, like checking the 11 views in TC-044</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 L5.6 10.4 L11.5 3.8"/></svg></span><span>Security and access control testing</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5 L5.6 10.4 L11.5 3.8"/></svg></span><span>Teamwork and communication</span></li></ul></div>
+      <div class="card inv rv r"><span class="label">What I still need to improve</span><ul><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7 H11.5 M8 3.5 L11.5 7 L8 10.5"/></svg></span><span>Writing test cases on my own from requirements</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7 H11.5 M8 3.5 L11.5 7 L8 10.5"/></svg></span><span>A deeper understanding of requirements and traceability</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7 H11.5 M8 3.5 L11.5 7 L8 10.5"/></svg></span><span>Automated testing tools (IM, Chapter 6)</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7 H11.5 M8 3.5 L11.5 7 L8 10.5"/></svg></span><span>White-box testing and reading code</span></li><li><span class="mk"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7 H11.5 M8 3.5 L11.5 7 L8 10.5"/></svg></span><span>Time management</span></li></ul></div>
+    </div>
+    <div class="grade rv">
+      <div class="g">1.00</div>
+      <div><span class="label">Why I'd give myself this grade</span>
+        <p>I completed my part in all five test cycles, and I executed and documented all 14 of my test cases. I also
+           helped with documentation and re-testing, not only execution. Even though I still have things to improve,
+           I finished all my responsibilities and learned something from every cycle.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 FEEDBACK -->
+<section class="sec" id="feedback" style="padding-top:20px">
+  <div class="wrap">
+    <header class="sec-head rv"><span class="sec-num">06</span><h2>My <b>Feedback</b></h2><p>Honest feedback on the course and on our teacher.</p></header>
+    <div class="fb">
+      <article class="card lift rv l"><h3><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 H17 L21 8 V24 H8 Z"/><path d="M17 4 V8 H21 M11 13 H18 M11 17 H18 M11 21 H15"/></svg> About the Course</h3>
+        <div class="q"><span class="label">What I liked</span><ul>
+          <li>The testing was hands-on, on a real system (KULTOURA), not only theory.</li>
+          <li>The E8 and E9 templates gave us a clear format to follow.</li>
+          <li>Having several test cycles let us see the full bug life cycle.</li>
+          <li>Working as a group let us learn from each other.</li></ul></div>
+        <div class="q"><span class="label">What can be improved</span><ul>
+          <li>More examples or demos before the actual testing.</li>
+          <li>A shorter version or summary of the IM (it has 327 pages).</li>
+          <li>More time between test cycles.</li></ul></div>
+        <div class="q"><span class="label">What I'd recommend for future students</span><ul>
+          <li>Testing another group's real system, like we did with KULTOURA.</li>
+          <li>Writing their own test cases from requirements.</li>
+          <li>Trying an automated testing tool like Selenium.</li></ul></div></article>
+      <article class="card lift rv r"><h3><svg viewBox="0 0 28 28" width="22" height="22" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="3.5"/><circle cx="19" cy="10" r="3.5"/><path d="M4 23 C4 17 16 17 16 23 M13 18 C15 16 24 16 24 23"/></svg> About Ma'am Jaurigue</h3>
+        <div class="q"><span class="label">What I appreciated</span>
+          <p>She made her own instructional material for IT 414 and let us test a real system instead of only studying
+             theory. Her templates and instructions were clear, and she let us learn as a group. She's approachable and
+             easy to ask questions. She's also very kind, considerate, cheerful, and understanding, and she keeps up with
+             how students feel and think.</p></div>
+        <div class="q"><span class="label">What can be improved</span><p>A summary or highlights for each chapter of the IM.</p></div>
+        <div class="q"><span class="label">Suggestions</span>
+          <p>I don't have a big suggestion because the class already ran well. The only thing I'd add is what I mentioned:
+             a summary or highlights of each IM chapter to make reviewing easier.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 07 REFLECTION -->
+<section class="sec dark refl" id="reflection">
+  <div class="wrap">
+    <div>
+      <span class="sec-num rv">07</span>
+      <h2 class="rv" style="font-weight:400;font-size:clamp(30px,3.6vw,44px)">My Final <b>Reflection</b></h2>
+      <p class="quote">&ldquo;<span class="w">After</span> <span class="w">taking</span> <span class="w">Software</span> <span class="w">Quality</span> <span class="w">Assurance,</span> <span class="w">I</span> <span class="w">realized</span> <span class="w">that</span> <span class="w">testing</span> <span class="w">is</span> <u><span class="w">not</span> <span class="w">just</span> <span class="w">clicking</span> <span class="w">around</span></u> <span class="w">to</span> <span class="w">find</span> <span class="w">errors,</span> <span class="w">but</span> <b><span class="w">a</span> <span class="w">careful</span> <span class="w">process</span> <span class="w">of</span> <span class="w">checking</span> <span class="w">whether</span> <span class="w">a</span> <span class="w">system</span> <span class="w">does</span> <span class="w">what</span> <span class="w">it</span> <span class="w">should,</span> <span class="w">and</span> <span class="w">what</span> <span class="w">it</span> <span class="w">should</span> <span class="w">not.</span></b>&rdquo;</p>
+      <p class="body rv">When I started IT 414, I thought testing meant clicking everything and waiting for an error. After five
+         test cycles on KULTOURA, I see it differently. I also realized that quality does not happen by accident. It comes
+         from clear requirements, careful testing, honest documentation, and a team that works together. I'll bring that
+         into my capstone and the systems I build after college.</p>
+    </div>
+    <div class="refl-art rv r"><svg viewBox="0 0 320 360" class="ill ill-cover bookend" role="img" aria-label="Illustration of a student tester with a laptop and magnifying glass" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <path d="M6 338 H314" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 300 C50 262 110 250 160 262 C210 250 276 260 272 302 C270 332 222 340 162 336 C102 340 54 330 52 300 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 304 C132 284 192 282 232 306" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 318 C104 322 126 322 142 316" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 312 C52 318 58 332 74 330 C88 330 92 320 84 314 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 314 C276 318 276 334 258 334 C246 334 240 326 248 318 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 272 C96 222 112 168 160 160 C212 168 226 222 214 272 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 196 C138 224 134 246 126 266" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M150 178 C164 206 158 238 168 266" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M190 186 C200 214 204 238 196 262" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M140 172 C150 184 170 184 182 172" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  
+  <path d="M154.0 142.0 L154.0 160.0 L174.0 160.0 L174.0 142.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132.0 116.0 C130.0 82.0 156.0 70.0 174.0 74.0 C194.0 78.0 196.0 106.0 190.0 126.0
+           C188.0 144.0 174.0 154.0 160.0 152.0 C142.0 150.0 132.0 136.0 132.0 116.0 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130.0 122.0 C120.0 86.0 146.0 62.0 172.0 66.0 C196.0 68.0 206.0 86.0 196.0 100.0
+           C182.0 92.0 166.0 94.0 158.0 104.0 C154.0 112.0 150.0 118.0 146.0 116.0
+           C142.0 110.0 136.0 112.0 136.0 120.0 C136.0 128.0 130.0 130.0 130.0 122.0 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140.0 120.0 C134.0 118.0 132.0 128.0 140.0 132.0" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="eye" cx="176.0" cy="114.0" r="2.6" fill="#000"/>
+  <path d="M168.0 99.0 L182.0 97.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M167.0 113.0 L142.0 117.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="lens"><circle cx="176.0" cy="113.0" r="8.6" fill="none" stroke="#000" stroke-width="2.8"/></g>
+  <path d="M184.6 112.0 L191.0 111.0" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M188.0 116.0 L194.0 128.0 L187.0 129.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.0 140.0 C178.0 142.0 182.0 141.0 185.0 138.0" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M170 212 L250 194 L264 256 L184 272 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="logo-dot" cx="218" cy="234" r="6" fill="#fff"/>
+  <path d="M132 276 L266 256" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <path d="M122 200 C108 238 124 266 168 266" stroke="#fff" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M122 200 C108 238 124 266 168 266" stroke="#000" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="172" cy="265" r="8" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="mag-arm"><path d="M204 184 C236 168 246 140 248 116" stroke="#fff" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <path d="M204 184 C236 168 246 140 248 116" stroke="#000" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <circle cx="249" cy="110" r="8" fill="#fff" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M252 102 L260 90" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="274" cy="70" r="24" fill="#fff" stroke="#000" stroke-width="4"/>
+  <path d="M262 62 C266 54 274 52 280 54" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path class="spark s1" d="M18 92 l6 -6 m-6 0 l6 6" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="spark s2" d="M296 150 l8 0 m-4 -4 l0 8" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="spark s3" cx="44" cy="170" r="3" fill="#000"/>
+</svg></div>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <span><b>Jherwin C. Magpantay</b> · My Journey in Software Testing · IT 414, December 2026</span>
+    <div class="links">
+      <a class="btn" href="https://github.com/magpantayjherwin-web" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg> GitHub</a>
+      <a class="btn" href="assets/Magpantay-SQA-Portfolio.pdf" download>Portfolio PDF <svg width="14" height="14" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 1.5 V8 M2 5.2 L5 8 L8 5.2"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<a class="to-top" href="#top" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5 V2 M2 4.8 L5 2 L8 4.8"/></svg></a>
+
+<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Evidence image">
+  <button class="close" aria-label="Close">&times;</button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
