@@ -366,3 +366,19 @@ footer .links { display: flex; gap: 12px; flex-wrap: wrap; }
   .quote .w { opacity: 1; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- v1.3: "on the move" character (speed lines, wind, puffs) ---------- */
+.ill-cover.moving { animation: none; overflow: visible; }
+.moving .rider { transform-box: view-box; transform-origin: 160px 330px; animation: ride .42s ease-in-out infinite alternate; }
+@keyframes ride { from { transform: translate(0, 0) rotate(0); } to { transform: translate(3px, -4px) rotate(-1.2deg); } }
+.moving .speed { stroke-dasharray: 60 260; stroke-dashoffset: 0; animation: streak 1s linear infinite; }
+@keyframes streak { from { stroke-dashoffset: 60; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } to { stroke-dashoffset: -260; opacity: 0; } }
+.moving .puff { transform-box: fill-box; transform-origin: center; animation: puff 1.4s ease-out infinite; opacity: 0; }
+@keyframes puff { 0% { transform: translate(0, 0) scale(.5); opacity: 0; } 15% { opacity: 1; }
+                  100% { transform: translate(-70px, -10px) scale(1.4); opacity: 0; } }
+.moving .gust { stroke-dasharray: 40; animation: gust 1.2s ease-in-out infinite; }
+.moving .gust.g2 { animation-delay: .4s; }
+@keyframes gust { 0% { stroke-dashoffset: 40; opacity: 0; transform: translateX(6px); } 40% { opacity: 1; }
+                  100% { stroke-dashoffset: -40; opacity: 0; transform: translateX(-18px); } }
+.moving .ground { animation: ground .7s linear infinite; }
+@keyframes ground { from { transform: translateX(0); opacity: 1; } to { transform: translateX(-70px); opacity: .2; } }
